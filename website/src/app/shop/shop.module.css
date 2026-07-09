@@ -1,0 +1,143 @@
+.container {
+  min-height: 100vh;
+  padding-top: 100px;
+  background-color: var(--color-mango-cream);
+}
+
+.header {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.header h1 {
+  font-size: 3rem;
+  color: var(--color-orchard-green);
+  margin-bottom: 1rem;
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: var(--color-earth-brown);
+  font-family: var(--font-sans);
+}
+
+.products {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.productCard {
+  background-color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 4px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s ease;
+}
+
+.productCard:hover {
+  transform: translateY(-5px);
+}
+
+.tag {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-dawn-gold);
+  color: var(--color-charcoal);
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.productCard h2 {
+  font-size: 1.6rem;
+  color: var(--color-charcoal);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.weight {
+  text-align: center;
+  color: var(--color-orchard-green);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  color: var(--color-earth-brown);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.features {
+  list-style: none;
+  margin-bottom: 2.5rem;
+}
+
+.features li {
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+  font-size: 0.95rem;
+  color: var(--color-charcoal);
+}
+
+.features li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--color-orchard-green);
+}
+
+.buyBtn {
+  width: 100%;
+  padding: 1.2rem;
+  background-color: transparent;
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-charcoal);
+  border-radius: 2px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.productCard:hover .buyBtn {
+  background-color: var(--color-charcoal);
+  color: var(--color-mango-cream);
+}
+
+.philosophy {
+  text-align: center;
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 3rem 2rem;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.philosophy h3 {
+  color: var(--color-orchard-green);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.philosophy p {
+  color: var(--color-earth-brown);
+  font-size: 1.1rem;
+  font-style: italic;
+}

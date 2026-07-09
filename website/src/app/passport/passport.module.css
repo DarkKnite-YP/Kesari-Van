@@ -1,0 +1,151 @@
+.container {
+  min-height: 100vh;
+  padding-top: 100px;
+  background-color: var(--color-mango-cream);
+  padding-bottom: 4rem;
+}
+
+.header {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+}
+
+.header h1 {
+  font-size: 3rem;
+  color: var(--color-charcoal);
+  margin-bottom: 1rem;
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: var(--color-earth-brown);
+  font-family: var(--font-sans);
+}
+
+.passportCard {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  background-color: #fff;
+  padding: 3rem;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  display: flex;
+  gap: 3rem;
+}
+
+.ownerInfo {
+  flex: 2;
+}
+
+.ownerInfo h2 {
+  font-size: 1.8rem;
+  color: var(--color-orchard-green);
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat span {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 0.25rem;
+}
+
+.stat strong {
+  font-size: 1.2rem;
+  color: var(--color-charcoal);
+}
+
+.achievements {
+  flex: 1;
+  background-color: var(--color-dawn-gold);
+  padding: 2rem;
+  border-radius: 4px;
+}
+
+.achievements h3 {
+  font-size: 1.2rem;
+  color: var(--color-charcoal);
+  margin-bottom: 1.5rem;
+}
+
+.badges {
+  list-style: none;
+}
+
+.badges li {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-charcoal);
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.timeline h3 {
+  font-size: 1.8rem;
+  color: var(--color-charcoal);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.timelineItem {
+  display: flex;
+  margin-bottom: 2rem;
+  border-left: 2px solid var(--color-dawn-gold);
+  padding-left: 2rem;
+  position: relative;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-orchard-green);
+  border-radius: 50%;
+}
+
+.date {
+  font-weight: 600;
+  color: var(--color-orchard-green);
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.event {
+  color: var(--color-earth-brown);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .passportCard {
+    flex-direction: column;
+  }
+  .timelineItem {
+    flex-direction: column;
+  }
+  .date {
+    margin-bottom: 0.5rem;
+  }
+}

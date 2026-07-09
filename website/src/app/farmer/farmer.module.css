@@ -1,0 +1,87 @@
+.container {
+  min-height: 100vh;
+  padding-top: 100px;
+  background-color: var(--color-mango-cream);
+}
+
+.header {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+}
+
+.header h1 {
+  font-size: 3rem;
+  color: var(--color-orchard-green);
+  margin-bottom: 1rem;
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: var(--color-earth-brown);
+  font-family: var(--font-sans);
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.storyText {
+  flex: 1;
+}
+
+.storyText h2 {
+  font-size: 2rem;
+  color: var(--color-charcoal);
+  margin-bottom: 1.5rem;
+}
+
+.storyText p {
+  font-size: 1.1rem;
+  color: var(--color-earth-brown);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.gallery {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.photoPlaceholder {
+  background-color: rgba(92, 74, 61, 0.1);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-earth-brown);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  padding: 2rem;
+}
+
+.photoPlaceholder.large {
+  height: 350px;
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.photoGrid .photoPlaceholder {
+  height: 200px;
+}
+
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+}
